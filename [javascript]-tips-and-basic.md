@@ -6,5 +6,5 @@ day1 키보드의 특정 키를 입력 받아서 이벤트를 처리하는 page.
 `kbd {font-family:monospace;}`
 
 data-key or data-? 류를 가지고 있는 element 를 찾을때 
-`document.querySelector(`div[data-key='${key}']`)`
+`document.querySelector("div[data-key='${key}']")`
 와 같은 방법을 사용할 수 있음
